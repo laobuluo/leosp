@@ -1,0 +1,82 @@
+/* LEOSP Admin Styles */
+
+.leosp-settings .form-table th {
+	width: 200px;
+}
+
+.leosp-settings .description .required {
+	color: #d63638;
+}
+
+/* Toggle switch */
+.leosp-toggle {
+	position: relative;
+	display: inline-block;
+	width: 52px;
+	height: 28px;
+	cursor: pointer;
+}
+
+.leosp-toggle input {
+	opacity: 0;
+	width: 0;
+	height: 0;
+}
+
+.leosp-toggle-slider {
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background-color: #ccc;
+	border-radius: 28px;
+	transition: 0.3s;
+}
+
+.leosp-toggle-slider::before {
+	content: "";
+	position: absolute;
+	height: 22px;
+	width: 22px;
+	left: 3px;
+	bottom: 3px;
+	background-color: white;
+	border-radius: 50%;
+	transition: 0.3s;
+}
+
+.leosp-toggle input:checked + .leosp-toggle-slider {
+	background-color: #00a32a;
+}
+
+.leosp-toggle input:checked + .leosp-toggle-slider::before {
+	transform: translateX(24px);
+}
+
+.leosp-toggle input:focus + .leosp-toggle-slider {
+	box-shadow: 0 0 0 1px #fff, 0 0 0 3px #2271b1;
+}
+
+/* Off state - red tint when unchecked */
+.leosp-toggle-off {
+	background-color: #dcdcde;
+}
+
+.leosp-toggle input:checked + .leosp-toggle-off {
+	background-color: #00a32a;
+}
+
+.leosp-test-result {
+	margin-left: 10px;
+	vertical-align: middle;
+	font-weight: 500;
+}
+
+.leosp-test-result.success {
+	color: #00a32a;
+}
+
+.leosp-test-result.error {
+	color: #d63638;
+}

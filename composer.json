@@ -1,0 +1,22 @@
+{
+    "name": "leosp/wordpress-object-storage",
+    "description": "WordPress S3-compatible object storage plugin",
+    "type": "wordpress-plugin",
+    "require": {
+        "php": ">=8.1",
+        "aws/aws-sdk-php": "*"
+    },
+    "minimum-stability": "dev",
+    "repositories": [
+        {
+            "type": "path",
+            "url": "./aws-sdk",
+            "options": {
+                "symlink": false
+            }
+        }
+    ],
+    "config": {
+        "optimize-autoloader": true
+    }
+}
